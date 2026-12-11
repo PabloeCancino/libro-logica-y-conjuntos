@@ -66,74 +66,81 @@ Los **diagramas de Venn**, ideados por John Venn en 1880, representan las relaci
 <div style="display:flex; flex-wrap:wrap; gap:18px; justify-content:center; margin:20px 0;">
 
 <figure style="margin:0; text-align:center;">
-<svg viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="2" y="2" width="236" height="150" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-  <text x="12" y="20" font-size="14" fill="#334155">U</text>
+<svg class="venn" viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="none" stroke="#94a3b8" class="marco" stroke-width="2"/>
+  <text x="12" y="20" font-size="14" fill="#334155" class="etiqueta">U</text>
   <circle cx="95" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
   <circle cx="145" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
-  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="55" y="90" font-size="16" fill="#1e3a8a">A</text>
-  <text x="180" y="90" font-size="16" fill="#1e3a8a">B</text>
+  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <text x="55" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">A</text>
+  <text x="180" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">B</text>
 </svg>
 <figcaption>Unión A ∪ B</figcaption>
 </figure>
 
 <figure style="margin:0; text-align:center;">
-<svg viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
+<svg class="venn" viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="clipA2"><circle cx="95" cy="90" r="55"/></clipPath>
   </defs>
-  <rect x="2" y="2" width="236" height="150" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-  <text x="12" y="20" font-size="14" fill="#334155">U</text>
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="none" stroke="#94a3b8" class="marco" stroke-width="2"/>
+  <text x="12" y="20" font-size="14" fill="#334155" class="etiqueta">U</text>
   <circle cx="145" cy="90" r="55" fill="#93c5fd" opacity="0.9" clip-path="url(#clipA2)"/>
-  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="55" y="90" font-size="16" fill="#1e3a8a">A</text>
-  <text x="180" y="90" font-size="16" fill="#1e3a8a">B</text>
+  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <text x="55" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">A</text>
+  <text x="180" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">B</text>
 </svg>
 <figcaption>Intersección A ∩ B</figcaption>
 </figure>
 
 <figure style="margin:0; text-align:center;">
-<svg viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="2" y="2" width="236" height="150" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-  <text x="12" y="20" font-size="14" fill="#334155">U</text>
-  <circle cx="95" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
-  <circle cx="145" cy="90" r="55" fill="#ffffff"/>
-  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="55" y="90" font-size="16" fill="#1e3a8a">A</text>
-  <text x="180" y="90" font-size="16" fill="#1e3a8a">B</text>
+<svg class="venn" viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="maskDif"><rect x="0" y="0" width="240" height="190" fill="white"/><circle cx="145" cy="90" r="55" fill="black"/></mask>
+  </defs>
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="none" stroke="#94a3b8" class="marco" stroke-width="2"/>
+  <text x="12" y="20" font-size="14" fill="#334155" class="etiqueta">U</text>
+  <circle cx="95" cy="90" r="55" fill="#93c5fd" opacity="0.85" mask="url(#maskDif)"/>
+  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <text x="55" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">A</text>
+  <text x="180" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">B</text>
 </svg>
 <figcaption>Diferencia A ∖ B</figcaption>
 </figure>
 
 <figure style="margin:0; text-align:center;">
-<svg viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
+<svg class="venn" viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="clipA4"><circle cx="95" cy="90" r="55"/></clipPath>
+    <mask id="maskSim"><rect x="0" y="0" width="240" height="190" fill="white"/><circle cx="145" cy="90" r="55" fill="black" clip-path="url(#clipA4)"/></mask>
   </defs>
-  <rect x="2" y="2" width="236" height="150" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-  <text x="12" y="20" font-size="14" fill="#334155">U</text>
-  <circle cx="95" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
-  <circle cx="145" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
-  <circle cx="145" cy="90" r="55" fill="#ffffff" clip-path="url(#clipA4)"/>
-  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="55" y="90" font-size="16" fill="#1e3a8a">A</text>
-  <text x="180" y="90" font-size="16" fill="#1e3a8a">B</text>
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="none" stroke="#94a3b8" class="marco" stroke-width="2"/>
+  <text x="12" y="20" font-size="14" fill="#334155" class="etiqueta">U</text>
+  <g mask="url(#maskSim)">
+    <circle cx="95" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
+    <circle cx="145" cy="90" r="55" fill="#93c5fd" opacity="0.85"/>
+  </g>
+  <circle cx="95" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <circle cx="145" cy="90" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <text x="55" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">A</text>
+  <text x="180" y="90" font-size="16" fill="#1e3a8a" class="etiqueta">B</text>
 </svg>
 <figcaption>Diferencia simétrica A Δ B</figcaption>
 </figure>
 
 <figure style="margin:0; text-align:center;">
-<svg viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
-  <rect x="2" y="2" width="236" height="150" rx="8" fill="#93c5fd" opacity="0.85" stroke="#94a3b8" stroke-width="2"/>
-  <text x="12" y="20" font-size="14" fill="#1e3a8a">U</text>
-  <circle cx="120" cy="95" r="55" fill="#ffffff"/>
-  <circle cx="120" cy="95" r="55" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-  <text x="112" y="99" font-size="16" fill="#1e3a8a">A</text>
+<svg class="venn" viewBox="0 0 240 190" width="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="maskComp"><rect x="0" y="0" width="240" height="190" fill="white"/><circle cx="120" cy="95" r="55" fill="black"/></mask>
+  </defs>
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="#93c5fd" opacity="0.85" mask="url(#maskComp)"/>
+  <rect x="2" y="2" width="236" height="150" rx="8" fill="none" stroke="#94a3b8" class="marco" stroke-width="2"/>
+  <text x="12" y="20" font-size="14" fill="#1e3a8a" class="etiqueta">U</text>
+  <circle cx="120" cy="95" r="55" fill="none" stroke="#1d4ed8" class="contorno" stroke-width="2"/>
+  <text x="112" y="99" font-size="16" fill="#1e3a8a" class="etiqueta">A</text>
 </svg>
 <figcaption>Complemento A<sup>c</sup></figcaption>
 </figure>

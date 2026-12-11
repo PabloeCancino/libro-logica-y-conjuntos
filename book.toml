@@ -15,6 +15,7 @@ preferred-dark-theme = "navy"
 mathjax-support = true
 git-repository-url = "https://github.com/PabloeCancino/libro-logica-y-conjuntos"
 site-url = "/libro-logica-y-conjuntos/"
+additional-css = ["theme/figuras.css"]
 
 [output.html.search]
 enable = true
